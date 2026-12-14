@@ -1,0 +1,3 @@
+# dimensional-fields — stays within our environment, not for public distribution
+.claude/
+.env
