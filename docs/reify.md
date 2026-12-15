@@ -29,9 +29,10 @@ Reify's final output is an answer to a person's question, in plain words, drawn 
 - Judge: a different model checks the answer against its sources
 - Return: the answer comes back with its sources, the judge's view, and anything left unanswered
 
-**Three rules keep an answer sound.**
+**Four rules keep an answer sound.**
 
 - Answer from published text, not from rebuilt readings, which can invent detail
+- Lay no narrative over a finding: tell it as it was measured, so seeing a parent less often is not told as a weaker bond, and an association is not told as a cause
 - Use public material only
 - Treat questions as outside views: they may suggest what to study next, but they never become data
 
@@ -39,3 +40,4 @@ Reify's final output is an answer to a person's question, in plain words, drawn 
 
 <!-- llm: claude-opus-5-5 | 2026-12-10 | dimensional-fields/for_repo/docs/reify.md | from draft/2_editing on John's word; inbox ids and personal asides removed, links made relative -->
 <!-- llm: claude-opus-5-5 | 2026-12-10 | dimensional-fields/for_repo/docs/reify.md | two layers: reading and appendix, with a test of success (from Cowork note 11, 2026-09-23), on John's word -->
+<!-- llm: claude-opus-5-5 | 2026-12-15 | dimensional-fields/for_repo/docs/reify.md | fourth rule: lay no narrative over a finding, tell it as it was measured; ported from the draft on John's word -->
