@@ -13,7 +13,13 @@ Depth:  field channel  →  reading channel  ──┐
 Width:  survey channel  ─────────────────────┘        ↓
                                               meeting channel (claims against width; the narrative test)
                                                        ↓
-                                              model channel (not built)  →  expression channel
+                                  ┌────────── findings (tested results)
+                                  │                    ↓
+                                  │           reference channel (proposed: marked fills for what accounts leave out)
+                              now │                    ↓
+                                  │           model channel (not built)
+                                  │                    ↓  later
+                                  └─────────→ expression channel
 ```
 
 | Channel | Does | State | Proposed |
@@ -23,6 +29,7 @@ Width:  survey channel  ──────────────────�
 | Survey | seals the data, freezes a test before looking, lets out only summary numbers | built | keep |
 | Check | blind second reader, round trip, role reversal: what earns its place | built | keep |
 | Meeting | sorts what accounts claim against the surveys | partial, by hand | add as its own component |
+| Reference | fills what accounts leave out, marked: evidence from other sources, or a ranged estimate from surveys; studies the pattern of absences first | not built | add |
 | Model | predicts beneficial outcomes | not built | the goal |
 | Expression | reify's prose, the site, the Q&A page | partial | keep and finish |
 | Store | files and links readings across cases | built, little used | keep or park |
@@ -68,11 +75,20 @@ Width:  survey channel  ──────────────────�
 
 ## Channels still to come, or partly built
 
+**Reference channel: fill what accounts leave out, marked (NOT BUILT; ADD)**
+- Reads cells where a dimension applies and the account gives no basis (`unstated`), and solid data: width surveys, and depth readings that passed check and meeting
+- Writes marked fills of two kinds kept apart: evidence (another account or record states it) and estimate (a range of plausible values from population data, with sensitivity ranges, because these gaps are not random)
+- Studies the pattern of absences before filling anything; a finding such as a child not heard is never filled, and a voice or a view is never estimated
+- Gives the [commitment](commitments.md) to a baseline that fills omissions its place in the flow; that wording changes only when a first estimate is made
+- Lives in: nothing yet; the design is not yet published
+
 **Model channel: predict beneficial outcomes (NOT BUILT)**
 - The goal since the first pillar document; the tested patterns from width and depth are what it would build on
 
 **Expression channel: back into human words (PARTIAL)**
 - Reify turns readings into prose; the site, the findings pages and the LinkedIn drafts carry results out
+- Findings come straight here today; answers from the model come later, through the reference and model channels, once they are built
+- This is the second place an imposed narrative can get in, after the field channel: a finding told more strongly than it was measured
 - The Q&A page: starter suggestions on a web page; a secondary LLM takes the question to the central Claude Code and holds a conversation with it; the answer is judged and returned to the page
 - Exists: a private demo page, the relay that lets ChatGPT question Claude, the Codex judge; missing: the public page and the wiring between them
 - Lives in: reify.py, publish_repos, private_field/demo, ~/relay
@@ -89,3 +105,4 @@ Width:  survey channel  ──────────────────�
 - Settle the name first: the conflict operator already uses "entangled" for hidden structural links
 
 <!-- llm: claude-opus-5-5 | 2026-12-10 | dimensional-fields/for_repo/docs/middle_layer.md | from draft/2_editing/80_middle_layer.md on John's word; channel table kept; inbox id, backup path and 'John' asides removed -->
+<!-- llm: claude-opus-5-5 | 2026-12-15 | dimensional-fields/for_repo/docs/middle_layer.md | findings-to-expression path drawn (now; reference and model later), reference channel added as proposed and not built (row and section), expression section names the path and the output-end narrative risk; ported from the draft on John's word, 'John' asides and the unpublished design link left out -->
