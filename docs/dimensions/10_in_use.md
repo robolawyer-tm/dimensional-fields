@@ -32,6 +32,12 @@ A dimension is one way an account of human conflict can vary; an operator is the
 - The rest have not been checked one by one by a blind second reader; the whole reading passed blind judges in the exoneration cases (true reading over a shuffled one), which speaks for the reading as a whole, not for each operator
 - Every reading so far was made by an AI (Claude) and checked by other AIs (Codex, Gemini); no person has yet checked them
 
+## General and field-specific
+
+- Most operators read any account of conflict, legal or not: speech acts, cooperation, authority, the social field, scale, bonds, how the account was produced, the speaker's position, and conflict itself
+- family_map was demanded by family court, where rebuilt accounts kept losing grandparents and who moved; it belongs to that field and travels only where families are the subject
+- A move to another field of conflict, for example at work or between neighbours, takes the general operators as they are; whatever the new field keeps losing proposes its own operator, which earns its place by the same tests
+
 ## Where theory is missing
 
 - Seven of thirteen operators rest on named outside theory (act_type, cooperative, social_field, structural, conflict, and partly authority and resonance)
@@ -49,3 +55,4 @@ A dimension is one way an account of human conflict can vary; an operator is the
 <!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/dimensions/10_in_use.md | where each operator stands: family_map kept, conflict not kept (blind check), ported from the draft on John's word -->
 <!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/dimensions/10_in_use.md | correction: the conflict rerun ran on 2026-12-08 (not awaited); after it, kappa about 0.6 behaviour, 0.3-0.4 window and counter-force, near chance on phase (codex_cf_001/after.txt) -->
 <!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/dimensions/10_in_use.md | standing of the other operators (not yet checked one by one) and who reads, ported from the draft on John's word -->
+<!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/dimensions/10_in_use.md | general and field-specific operators, for a move to another conflict field; ported from the draft on John's word -->
