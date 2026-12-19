@@ -22,6 +22,8 @@ Everything brought into the work, a reading, a measure, a survey result or a new
 - A blind second reader agrees with it often enough (reliable), and the round trip shows it carries what it claims (valid); it is kept only with both
 - It is recorded in the review ledger as kept, refined or retired; a failure changes or drops it, and the record stays
 
+- So far the readings are made by an AI (Claude) and the second readers are AIs from other companies (Codex, Gemini); no person has yet checked them, and no reading is called a human one
+
 **An example from December 2026: the family map.**
 
 - Proposed because rebuilt accounts kept losing grandparents, step-parents and who moved
@@ -38,3 +40,4 @@ Everything brought into the work, a reading, a measure, a survey result or a new
 <!-- llm: claude-opus-5-5 | 2026-12-10 | dimensional-fields/for_repo/docs/how_we_test.md | from draft/2_editing/97 on John's word -->
 <!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/how_we_test.md | kept step names reliable and valid; failure example: the conflict readings; ported from the draft on John's word -->
 <!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/how_we_test.md | correction: the conflict rerun ran on 2026-12-08 (not awaited); after it, kappa about 0.6 behaviour, 0.3-0.4 window and counter-force, near chance on phase (codex_cf_001/after.txt) -->
+<!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/how_we_test.md | who reads, ported from the draft on John's word -->
