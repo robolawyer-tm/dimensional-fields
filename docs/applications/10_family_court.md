@@ -22,6 +22,7 @@ When family courts and separations break the bonds between children and the peop
 - The surveys show patterns, not proof of cause; each family is described by one parent
 - A child's own words in a court decision do not survive our readings: they record that the child was heard, not what was said
 - Data that follows both sides of the same family over years (the Dutch NFN study) has been requested and not yet received
+- The readings of conflict itself (who escalated, whether a window for agreement was open) did not pass a blind check and are not used here ([Dimensions in use](../dimensions/10_in_use.md))
 
 ## Experimental: measuring a bond as one thing
 
@@ -39,3 +40,4 @@ When family courts and separations break the bonds between children and the peop
 <!-- llm: claude-opus-5-5 | 2026-12-10 | dimensional-fields/for_repo/docs/applications/10_family_court.md | from draft/2_editing/applications on John's word; inbox note removed -->
 <!-- llm: claude-opus-5-5 | 2026-12-10 | dimensional-fields/for_repo/docs/applications/10_family_court.md | experimental section: the written design (dyads, beyond common cause, stated falsification, boundary), from Claude's design note of 2026-10-05, on John's word -->
 <!-- llm: claude-opus-5-5 | 2026-12-14 | dimensional-fields/for_repo/docs/applications/10_family_court.md | bounded wording ported from the 2_editing draft (contact, not the bond; association, not cause; 52 of the 76 orders), on John's word for the first public version; his own words can replace it later -->
+<!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/applications/10_family_court.md | conflict readings not used (failed blind check), ported from the draft on John's word -->

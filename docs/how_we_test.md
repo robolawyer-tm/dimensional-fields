@@ -19,7 +19,7 @@ Everything brought into the work, a reading, a measure, a survey result or a new
 
 - It is proposed: from published theory, from lived experience in the accounts, or from what the readings keep losing
 - It is coded as an operator that cites the account's own words
-- A blind second reader agrees with it often enough, and the round trip shows it carries what it claims
+- A blind second reader agrees with it often enough (reliable), and the round trip shows it carries what it claims (valid); it is kept only with both
 - It is recorded in the review ledger as kept, refined or retired; a failure changes or drops it, and the record stays
 
 **An example from December 2026: the family map.**
@@ -28,4 +28,12 @@ Everything brought into the work, a reading, a measure, a survey result or a new
 - Coded as an operator placing each person in a circle of the child's life, before and after
 - A second AI, reading blind, agreed on about nine placements in ten, and the rebuilt accounts stopped losing the wider family
 
+**An example of a failure, the same month: the conflict readings.**
+
+- The conflict operator places an account on its schema, behaviour, window, escalation and counter-force, citing Granovetter, Glasl, Durkheim and Bandura
+- A second AI, reading the 27 family accounts blind, agreed only weakly with it (kappa 0.2 to 0.5), well short of the bar
+- One cause was found: it misread a court declining a proposed move, where the blind reader sided with Claude's own direct reading, made without the operator
+- Its definitions were revised; until a rerun passes, the conflict dimensions are not kept, and the applications that leaned on them say so
+
 <!-- llm: claude-opus-5-5 | 2026-12-10 | dimensional-fields/for_repo/docs/how_we_test.md | from draft/2_editing/97 on John's word -->
+<!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/how_we_test.md | kept step names reliable and valid; failure example: the conflict readings; ported from the draft on John's word -->

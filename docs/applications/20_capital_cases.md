@@ -17,6 +17,7 @@ The work's tools were first built and tested on DNA exonerations, including a ca
 
 - The tools read how a wrongful conviction was produced; they do not predict guilt or innocence, by design
 - Two cases establish that the method works, not what is typical; the field paused here while the tools moved to family court
+- Three of the six dimensions in that match come from the conflict readings (schema, behaviour, terrain), which later failed a blind check on family accounts ([Dimensions in use](../dimensions/10_in_use.md)); the match should be read with that in mind until they are checked on these cases
 
 ## Starter questions
 
@@ -24,3 +25,4 @@ The work's tools were first built and tested on DNA exonerations, including a ca
 - What did two very different exonerations have in common?
 
 <!-- llm: claude-opus-5-5 | 2026-12-10 | dimensional-fields/for_repo/docs/applications/20_capital_cases.md | from draft/2_editing/applications on John's word; inbox note removed -->
+<!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/applications/20_capital_cases.md | limit carried in from the technical side: three of the six matched dimensions are conflict readings, not kept; ported from the draft on John's word -->
