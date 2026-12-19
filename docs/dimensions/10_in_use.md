@@ -28,7 +28,7 @@ A dimension is one way an account of human conflict can vary; an operator is the
 
 - Kept needs both a blind second reader who agrees (reliable) and a round trip that holds (valid) ([Operators and dimensions](00_README.md))
 - family_map is kept: a second AI, reading 27 family accounts blind, agreed about nine times in ten (kappa about 0.8 to 0.9), and the round trip stopped losing the wider family
-- conflict is not kept: a second AI, reading the same 27 accounts blind, agreed only weakly (kappa about 0.5 on behaviour, 0.2 to 0.4 on window, phase and counter-force); its definitions were revised and await a rerun
+- conflict is not kept: a second AI, reading the same 27 accounts blind, agreed only weakly; its definitions were revised and rerun, which fixed how it read a court declining a move, but agreement stayed short of the bar (kappa about 0.6 on behaviour, 0.3 to 0.4 on window and counter-force, near chance on escalation phase)
 
 ## Where theory is missing
 
@@ -45,3 +45,4 @@ A dimension is one way an account of human conflict can vary; an operator is the
 <!-- llm: claude-opus-5-5 | 2026-12-09 | dimensional-fields/for_repo/docs/dimensions/10_in_use.md (from draft, on John's word; inbox ids, internal wording and the old narrative section removed) | created: dimensions defined by operators, theory sources from each operator's _src, John's rule applied -->
 <!-- llm: claude-opus-5-5 | 2026-12-10 | dimensional-fields/for_repo/docs/dimensions/10_in_use.md | founding-rule change decided by John: well-regarded by two routes, lived experience proposes -->
 <!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/dimensions/10_in_use.md | where each operator stands: family_map kept, conflict not kept (blind check), ported from the draft on John's word -->
+<!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/dimensions/10_in_use.md | correction: the conflict rerun ran on 2026-12-08 (not awaited); after it, kappa about 0.6 behaviour, 0.3-0.4 window and counter-force, near chance on phase (codex_cf_001/after.txt) -->

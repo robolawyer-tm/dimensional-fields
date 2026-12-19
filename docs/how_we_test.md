@@ -31,9 +31,10 @@ Everything brought into the work, a reading, a measure, a survey result or a new
 **An example of a failure, the same month: the conflict readings.**
 
 - The conflict operator places an account on its schema, behaviour, window, escalation and counter-force, citing Granovetter, Glasl, Durkheim and Bandura
-- A second AI, reading the 27 family accounts blind, agreed only weakly with it (kappa 0.2 to 0.5), well short of the bar
-- One cause was found: it misread a court declining a proposed move, where the blind reader sided with Claude's own direct reading, made without the operator
-- Its definitions were revised; until a rerun passes, the conflict dimensions are not kept, and the applications that leaned on them say so
+- A second AI, reading the 27 family accounts blind, agreed only weakly with it, well short of the bar
+- One cause was found: it misread a court declining a proposed move; its definitions were revised, and the rerun fixed that case
+- Agreement still fell short after the rerun (kappa about 0.6 on behaviour, 0.3 to 0.4 on window and counter-force, near chance on escalation phase), so the conflict dimensions are not kept, and the applications that leaned on them say so
 
 <!-- llm: claude-opus-5-5 | 2026-12-10 | dimensional-fields/for_repo/docs/how_we_test.md | from draft/2_editing/97 on John's word -->
 <!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/how_we_test.md | kept step names reliable and valid; failure example: the conflict readings; ported from the draft on John's word -->
+<!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/how_we_test.md | correction: the conflict rerun ran on 2026-12-08 (not awaited); after it, kappa about 0.6 behaviour, 0.3-0.4 window and counter-force, near chance on phase (codex_cf_001/after.txt) -->
