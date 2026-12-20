@@ -21,7 +21,7 @@ When family courts and separations break the bonds between children and the peop
 
 - The surveys show patterns, not proof of cause; each family is described by one parent
 - Most parents living apart from a child in these surveys are fathers; mothers in that position are too few to test separately
-- A child's own words in a court decision do not survive our readings: they record that the child was heard, not what was said
+- Our readings record a child's own words where a decision gives them, but not yet how the words reached the court: from the child, through a report, or through a parent; the test that rebuilds an account from its coded readings leaves the words out on purpose, and it often loses the people the child's word passed through
 - Data that follows both sides of the same family over years has been requested from two Dutch studies (NFN and OKiN) and not yet received; the German pairfam and FReDA surveys are approved for use, and their data has not yet arrived
 - The readings of conflict itself (who escalated, whether a window for agreement was open) did not pass a blind check and are not used here ([Dimensions in use](../dimensions/10_in_use.md))
 
@@ -43,3 +43,4 @@ When family courts and separations break the bonds between children and the peop
 <!-- llm: claude-opus-5-5 | 2026-12-14 | dimensional-fields/for_repo/docs/applications/10_family_court.md | bounded wording ported from the 2_editing draft (contact, not the bond; association, not cause; 52 of the 76 orders), on John's word for the first public version; his own words can replace it later -->
 <!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/applications/10_family_court.md | conflict readings not used (failed blind check), ported from the draft on John's word -->
 <!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/applications/10_family_court.md | limits restored (AI readers, mostly fathers, no follow-up signal, attempts too rare), distance gradient, data status; ported from the draft on John's word -->
+<!-- llm: claude-opus-5-5 | 2026-12-20 | dimensional-fields/for_repo/docs/applications/10_family_court.md | child's words sentence corrected (the readings record the words; the channel is not yet read; the round trip leaves the words out on purpose), ported from the draft on John's word -->
