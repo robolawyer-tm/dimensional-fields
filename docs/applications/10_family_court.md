@@ -8,7 +8,9 @@ When family courts and separations break the bonds between children and the peop
 - These studies measure how often a child and parent are in contact, not the bond itself, and they show association, not cause: either parent may have moved, and in one study contact was already lower before the move in families that later moved far
 - Where one parent says the other blocked visits, contact is rare far more often (about 19 points in the Dutch survey, mostly fathers' accounts), and a check outside the frozen test found the same among children living near; blocking may follow rare contact as well as cause it
 - The wider family tends to follow the children: in the same survey, parents whose children lived with them more often stayed in contact with their former in-laws (about 17 points)
+- A note before the next finding: it is about suicidal thoughts
 - Parents who rarely see a child they once lived with report suicidal thoughts far more often (24% against 8%, measured once, direction unknown; it was not seen eight to ten years later among the parents still answering, and attempts were too rare to test); in these data, children's distress was already present before the separation (a reading across tests, not a frozen claim)
+- If this touches you or someone close to you, help is free and confidential: in Canada and the United States, call or text 988; elsewhere, [findahelpline.com](https://findahelpline.com) lists helplines by country
 - In 123 far-move decisions, 52 of the 76 orders that set a schedule replaced weekly time with holiday and summer blocks, and none ordered make-up time or any check that the ordered time took place
 
 ## How it was found
@@ -44,3 +46,4 @@ When family courts and separations break the bonds between children and the peop
 <!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/applications/10_family_court.md | conflict readings not used (failed blind check), ported from the draft on John's word -->
 <!-- llm: claude-opus-5-5 | 2026-12-18 | dimensional-fields/for_repo/docs/applications/10_family_court.md | limits restored (AI readers, mostly fathers, no follow-up signal, attempts too rare), distance gradient, data status; ported from the draft on John's word -->
 <!-- llm: claude-opus-5-5 | 2026-12-20 | dimensional-fields/for_repo/docs/applications/10_family_court.md | child's words sentence corrected (the readings record the words; the channel is not yet read; the round trip leaves the words out on purpose), ported from the draft on John's word -->
+<!-- llm: claude-opus-5-5 | 2026-12-20 | dimensional-fields/for_repo/docs/applications/10_family_court.md | a note before the suicidal-thoughts finding and a crisis-support line after it, ported from the draft on John's word -->

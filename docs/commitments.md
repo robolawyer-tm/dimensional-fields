@@ -9,7 +9,7 @@ The work starts from a few commitments held on purpose and stated openly; they a
 
 - **Bonds matter.** The work is about bonding and what follows when bonds are broken; separating children from family they love causes pain on both sides
 - **Human thought is not rational reduction.** LOGOS is the whole: the analogic side (human structure with evolved morality) and the digital side (synthesis and codified ethics), joined by empathy
-- **Beneficial means restoration.** What counts as a good outcome is the repair of what was broken, not a better verdict
+- **Beneficial means restoration.** What counts as a good outcome is the repair of what was broken, not a better verdict; restoration has three parts, named apart because one can be true while the others are not: restoring the relationship itself, continuing what it carried, and making up for what cannot return. The work models beneficial outcomes from crisis material, where everybody benefits; nothing is forced, and where a separation protects a child, the child's safety is part of everybody benefiting
 - **Comprehension before cause.** An account is understood on its own terms before anything is concluded from it
 - **Social first, then the individual.** The work is socially focused: it models better shared circumstances, which then help individuals individually as required for the outcome to be beneficial
 - **The court is one stop along lived experience.** In a legal dispute the work reads both sides' opposing accounts against its referential system to (a) build a baseline that fills omissions where the accounts or other sources show them, and (b) model outcomes that are beneficial for all, saying plainly what any arrangement leaves unresolved
@@ -22,3 +22,4 @@ The work starts from a few commitments held on purpose and stated openly; they a
 
 <!-- llm: claude-opus-5-5 | 2026-12-10 | dimensional-fields/for_repo/docs/commitments.md | from draft/2_editing on John's word; inbox ids and personal asides removed, links made relative -->
 <!-- llm: claude-opus-5-5 | 2026-12-11 | dimensional-fields/for_repo/docs/commitments.md | hard core: social first, then the individual; the court as one stop (John's focus text, inbox id 20261211-122400-478471), on his word -->
+<!-- llm: claude-opus-5-5 | 2026-12-20 | dimensional-fields/for_repo/docs/commitments.md | restoration: three parts, John's words (nothing is forced; everybody benefits), and a child's safety as part of everybody benefiting; ported from the draft on John's word -->
