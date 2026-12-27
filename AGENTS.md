@@ -1,6 +1,6 @@
 # AGENTS.md — Dimensional Fields
 
-LOGOS — Left (analogic: human structure with evolved morality) / Right (digitality: synthesis and codified ethics), joined by empathy
+LOGOS — the analogical side (human structure with evolved morality and empathy: language mapping society and nature), connected by a conduit to digitality (synthesis and codified ethics)
 
 This is the first file read by AI agents working in this repository (Codex, Claude Code and others), and it is written so that a person can read it too.
 
@@ -29,3 +29,4 @@ This is the first file read by AI agents working in this repository (Codex, Clau
 <!-- llm: claude-opus-5-5 | 2026-12-10 | dimensional-fields/for_repo/AGENTS.md | Read next: how_we_test (after Commitments), on John's word -->
 <!-- llm: claude-opus-5-5 | 2026-12-10 | dimensional-fields/for_repo/AGENTS.md | Read next: applications, on John's word -->
 <!-- llm: claude-opus-5-5 | 2026-12-11 | dimensional-fields/for_repo/AGENTS.md | Read next: working rules (after How we test), on John's word; commitments line lists all six; dimensions line notes the plain glossary -->
+<!-- llm: claude-opus-5-5 | 2026-12-27 | dimensional-fields/for_repo/AGENTS.md | LOGOS line: LOGOS is the analogical side (empathy with it, nearly 'felt'), connected by a conduit to digitality, on John's word -->
